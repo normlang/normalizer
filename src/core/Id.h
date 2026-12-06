@@ -29,7 +29,7 @@ using Id32 = Id<quint32>;
 using Id64 = Id<quint64>;
 
 template <typename T>
-using Ids = QVector<T>;
+using Ids = QList<T>;
 
 using Ids8 = Ids<quint8>;
 using Ids16 = Ids<quint16>;

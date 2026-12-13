@@ -29,7 +29,16 @@ void NormProcess::addWorkspace(const QString& name, Id8 normspaceId) {
 
 }
 
+void NormProcess::addProject(const QString& name, Id8 normspaceId, Id8 workspaceId) {
+
+}
+
 Normspaces NormProcess::normspaces() const {
     Normspaces result;
+    return result;
+}
+
+Workspaces NormProcess::workspaces() const {
+    Workspaces result;
     return result;
 }

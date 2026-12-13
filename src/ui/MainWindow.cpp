@@ -42,9 +42,10 @@ void MainWindow::openNewWorkspace() {
 }
 
 void MainWindow::openNewProject() {
-    QString workDir = QStandardPaths::writableLocation(QStandardPaths::DocumentsLocation) + "/" + Application::Organization + "/projects";
-    NewProject newProject(workDir);
+    NewProject newProject(m_normProcess->normspaces(), m_normProcess->workspaces());
     if (newProject.exec() != QDialog::Accepted) return;
+
+    m_normProcess->addProject(newProject.name(), newProject.normspaceId(), newProject.workspaceId());
 }
 
 void MainWindow::openAbout() {

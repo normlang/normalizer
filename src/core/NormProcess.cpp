@@ -25,6 +25,11 @@ void NormProcess::addNormspace(const QString& name, const QString& directory) {
     m_taskTree->start();
 }
 
-void NormProcess::addWorkspace(const QString& name) {
+void NormProcess::addWorkspace(const QString& name, Id8 normspaceId) {
 
+}
+
+Normspaces NormProcess::normspaces() const {
+    Normspaces result;
+    return result;
 }

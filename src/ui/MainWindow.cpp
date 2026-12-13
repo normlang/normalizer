@@ -1,6 +1,7 @@
 #include "MainWindow.h"
 #include "core/Application.h"
 #include "core/NormProcess.h"
+#include "project/Normspace.h"
 #include "ui/dialog/NewNormspace.h"
 #include "ui/dialog/NewWorkspace.h"
 #include "ui/dialog/NewProject.h"
@@ -34,10 +35,10 @@ void MainWindow::openNewNormspace() {
 }
 
 void MainWindow::openNewWorkspace() {
-    NewWorkspace newWorkspace;
+    NewWorkspace newWorkspace(m_normProcess->normspaces());
     if (newWorkspace.exec() != QDialog::Accepted) return;
 
-    m_normProcess->addWorkspace(newWorkspace.name());
+    m_normProcess->addWorkspace(newWorkspace.name(), newWorkspace.normspaceId());
 }
 
 void MainWindow::openNewProject() {

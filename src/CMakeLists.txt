@@ -13,6 +13,7 @@ qt_add_library(common STATIC
     ui/dialog/NewWorkspace.h ui/dialog/NewWorkspace.cpp
     ui/dialog/StandardDialog.cpp ui/dialog/StandardDialog.h
     ui/widget/BrowseLayout.cpp ui/widget/BrowseLayout.h
+    project/Normspace.h
 )
 
 # For visibility in IDE (e.g., Qt Creator)

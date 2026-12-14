@@ -1,7 +1,6 @@
 #include "MainWindow.h"
 #include "core/Application.h"
 #include "core/NormProcess.h"
-#include "project/Normspace.h"
 #include "ui/dialog/NewNormspace.h"
 #include "ui/dialog/NewWorkspace.h"
 #include "ui/dialog/NewProject.h"

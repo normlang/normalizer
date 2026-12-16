@@ -15,6 +15,7 @@ qt_add_library(common STATIC
     ui/widget/BrowseLayout.cpp ui/widget/BrowseLayout.h
     project/Normspace.h
     project/Workspace.h
+    ui/dialog/Preferences.h ui/dialog/Preferences.cpp
 )
 
 # For visibility in IDE (e.g., Qt Creator)

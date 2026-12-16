@@ -4,6 +4,7 @@
 #include "ui/dialog/NewNormspace.h"
 #include "ui/dialog/NewWorkspace.h"
 #include "ui/dialog/NewProject.h"
+#include "ui/dialog/Preferences.h"
 #include "settings/FileSettings.h"
 #include <QMenuBar>
 #include <QMessageBox>
@@ -47,6 +48,11 @@ void MainWindow::openNewProject() {
     m_normProcess->addProject(newProject.name(), newProject.normspaceId(), newProject.workspaceId());
 }
 
+void MainWindow::openPreferences() {
+    Preferences preferences(this);
+    preferences.exec();
+}
+
 void MainWindow::openAbout() {
     QMessageBox::about(this, tr("About %1").arg(Application::Name),
 tr(R"(<h3>%1 %2</h3>
@@ -80,6 +86,9 @@ void MainWindow::createActions() {
 
     fileMenu->addSeparator();
     fileMenu->addAction(tr("Exit"), Qt::CTRL | Qt::Key_Q, this, &QMainWindow::close);
+
+    auto editMenu = menuBar()->addMenu(tr("Edit"));
+    editMenu->addAction(tr("Preferences..."), this, &MainWindow::openPreferences);
 
     auto helpMenu = menuBar()->addMenu(tr("Help"));
     helpMenu->addAction(tr("About %1...").arg(Application::Name), this, &MainWindow::openAbout);

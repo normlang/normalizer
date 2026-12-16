@@ -16,6 +16,7 @@ private slots:
     void openNewNormspace();
     void openNewWorkspace();
     void openNewProject();
+    void openPreferences();
     void openAbout();
 
 private:

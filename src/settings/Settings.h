@@ -14,4 +14,5 @@ protected:
     virtual QVariantList list(const QString& key) const = 0;
 
     virtual bool contains(const QString& key) const = 0;
+    virtual void remove(const QString& key) = 0;
 };

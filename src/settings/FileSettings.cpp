@@ -47,3 +47,8 @@ bool FileSettings::contains(const QString& key) const {
     QSettings settings;
     return settings.contains(key);
 }
+
+void FileSettings::remove(const QString& key) {
+    QSettings settings;
+    settings.remove(key);
+}

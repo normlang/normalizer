@@ -12,4 +12,6 @@ protected:
 
     virtual void setList(const QString& key, const QVariantList& list) = 0;
     virtual QVariantList list(const QString& key) const = 0;
+
+    virtual bool contains(const QString& key) const = 0;
 };

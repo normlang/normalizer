@@ -12,4 +12,6 @@ protected:
 
     void setList(const QString& key, const QVariantList& list) override;
     QVariantList list(const QString& key) const override;
+
+    bool contains(const QString& key) const override;
 };

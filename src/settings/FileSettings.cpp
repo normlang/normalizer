@@ -42,3 +42,8 @@ QVariantList FileSettings::list(const QString& key) const {
 
     return result;
 }
+
+bool FileSettings::contains(const QString& key) const {
+    QSettings settings;
+    return settings.contains(key);
+}

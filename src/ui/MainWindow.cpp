@@ -49,7 +49,7 @@ void MainWindow::openNewProject() {
 }
 
 void MainWindow::openPreferences() {
-    Preferences preferences(this);
+    Preferences preferences(m_fileSettings, this);
     preferences.exec();
 }
 

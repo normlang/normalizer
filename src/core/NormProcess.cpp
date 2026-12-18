@@ -1,6 +1,5 @@
 #include "NormProcess.h"
 #include <QtTaskTree/QtTaskTree>
-#include <QDebug>
 
 constexpr auto Norm = "norm";
 

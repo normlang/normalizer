@@ -36,5 +36,5 @@ Id8 NewWorkspace::normspaceId() const {
 }
 
 void NewWorkspace::setOkButtonState() {
-    setOkButtonEnabled(!m_nameLineEdit->text().isEmpty());
+    setOkButtonEnabled(!m_nameLineEdit->text().isEmpty() && m_normspaceComboBox->count() > 0);
 }

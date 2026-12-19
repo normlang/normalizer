@@ -59,5 +59,5 @@ Project::Target NewProject::target() const {
 }
 
 void NewProject::setOkButtonState() {
-    setOkButtonEnabled(!m_nameLineEdit->text().isEmpty());
+    setOkButtonEnabled(!m_nameLineEdit->text().isEmpty() && m_normspaceComboBox->count() > 0 && m_workspaceComboBox->count() > 0);
 }
